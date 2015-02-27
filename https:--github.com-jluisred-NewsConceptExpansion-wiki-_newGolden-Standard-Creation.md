@@ -3,10 +3,7 @@
 We selected 5 short videos from the [BBC One Minute World News Website ](http://www.bbc.com/news/video_and_audio/). Each video lasted from 1 to 3 minutes. The selection covered a wide range of subjects specifically: politics, armed conflicts, environmental events, legal disputes, and social news. The intention behind this topic choice was to fit international audiences, since we planned to perform a user study with international participants. 
 Subtitles of the videos were not available; therefore, a member of the team manually transcribed the speech in the videos.  After obtaining the transcriptions, the following steps were performed in order to obtain a set of unbiased candidate entities. We chose to focus only on entities of the types person, organisation and location because they can directly translate or answer three questions: Who is involved? What happened? Where did it take place? These questions are a subset taken from a well known concept in journalism known as the 5Ws (_who_, _what_, _when_, _where_ and _why_), which emphasizes the fundamental dimensions that an informative journalistic text should report on. Regarding the questions _when_ and _why_, there where discarded because in order to acquire meaningfulness they need to be modeled not only by single entities but also by more complex relations between them that are out of the scope of the current paper.
 
-First Header  | Second Header
-------------- | -------------
-Content Cell  | Content Cell
-Content Cell  | Content Cell
+
 
 ## Subtitles
 All entities of the type person, organisation and location were manually extracted from each one of the video subtitles and added to the unfiltered list of entities (candidate set). 
@@ -30,11 +27,13 @@ We used Google custom search to look for articles related to the video in three 
 We refined the candidate set  comprised of all found entities by eliminating all duplicated named entities and standardising names. For example, when we had ``Barack Obama'' as an entity and ``Obama'' as another entity we eliminated the shorter one and left the complete name. 
 	
 A total of 99 entities were obtained from all videos. For a distribution of entities among types and videos please see next Table :
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+
+Newscast Title  | Date  | Person  | Organization  | Location  | Total
+------------- | ------------- | ------------- | ------------- | ------------- | -------------
+Fugitive Edward Snowden applies for asylum in Russia  | 2013-07-03  | 11  | 7  | 10  | 28
+
+
 
 ## Online Survey
 We created an online survey with the aim of gathering information about the degree of interestingness of the entities in the candidate set. Based in \cite{vonBrzeski:2007:LCU:1321440.1321537} we define interestingness as to whether an entity is interesting, useful or compelling enough to tear the user away from the main thread of the document. 
