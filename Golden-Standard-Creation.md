@@ -26,8 +26,7 @@ We refined the candidate set  comprised of all found entities by eliminating all
 	
 A total of 99 entities were obtained from all videos. For a distribution of entities among types and videos please see next Table :
 
-{| class="wikitable"
-! Newscast Title
+{! Newscast Title
 ! Date
 ! Person
 ! Organization
