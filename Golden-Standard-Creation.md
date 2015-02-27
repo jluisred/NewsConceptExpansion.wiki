@@ -25,56 +25,12 @@ We used Google custom search to look for articles related to the video in three 
 We refined the candidate set  comprised of all found entities by eliminating all duplicated named entities and standardising names. For example, when we had ``Barack Obama'' as an entity and ``Obama'' as another entity we eliminated the shorter one and left the complete name. 
 	
 A total of 99 entities were obtained from all videos. For a distribution of entities among types and videos please see next Table :
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
-{! Newscast Title
-! Date
-! Person
-! Organization
-! Location
-! Total
-|-
-| Fugitive Edward Snowden applies for asylum in Russia
-| 2013-07-03
-| 11
-| 7
-| 10
-| 28
-|-
-| Egypt’s Morsi Vows to Stay in Power
-| 2013-07-23
-| 4
-| 5
-| 4
-| 17
-|-
-| Fukushima leak causes Japan concern
-| 2013-07-24
-| 7
-| 5
-| 5
-| 13
-|-
-| Rallies in US after Zimmerman Verdict
-| 2013-07-17
-| 9
-| 2
-| 8
-| 19
-|-
-| Royal Baby Prince Named George
-| 2013-07-15
-| 15
-| 1
-| 6
-| 22
-|-
-| Total
-| 
-| 46
-| 20
-| 33
-| 99
-|}
 ## Online Survey
 We created an online survey with the aim of gathering information about the degree of interestingness of the entities in the candidate set. Based in \cite{vonBrzeski:2007:LCU:1321440.1321537} we define interestingness as to whether an entity is interesting, useful or compelling enough to tear the user away from the main thread of the document. 
 
