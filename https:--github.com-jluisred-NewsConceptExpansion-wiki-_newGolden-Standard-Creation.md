@@ -32,6 +32,11 @@ A total of 99 entities were obtained from all videos. For a distribution of enti
 Newscast Title  | Date  | Person  | Organization  | Location  | Total
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------
 Fugitive Edward Snowden applies for asylum in Russia  | 2013-07-03  | 11  | 7  | 10  | 28
+Egypt’s Morsi Vows to Stay in Power | 2013-07-23  | 4  | 5  | 4  | 17
+Fukushima leak causes Japan concern | 2013-07-24  | 7  | 5  | 5  | 13
+Rallies in US after Zimmerman Verdict | 2013-07-17  | 9  | 2  | 8  | 19
+Royal Baby Prince Named George  | 2013-07-15  | 15  | 2  | 6  | 22
+Total  |    | 46  | 20  | 33  | 99
 
 
 
