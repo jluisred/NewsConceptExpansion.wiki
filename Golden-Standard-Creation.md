@@ -1,4 +1,135 @@
-# Gold Standard Generation
+# Gold Standard
+
+The gold standard is composed by a set of 5 short videos from the [BBC One Minute World News Website ](http://www.bbc.com/news/video_and_audio/) together with a list of Named Entities that better illustrate the context of the facts that is being depicted. Each named entity has an associated score normalized from _-1_ to _1_ in order to indicate its importance inside the whole set of video annotations.
+
+## Video 1: Fugitive Edward Snowden applies for asylum in Russia 
+Entity Label  | Score  
+------------- | ------------- 
+Edward Snowden | 0.5555556
+National Security Agency | 0.3777778
+Central Intelligence Agency | 0.0666667
+Glenn Greenwald | 0.0666667
+Foreign Intelligence Surveillance Court | 0
+Booz Allen Hamilton | -0.1333333
+Laura Poitras | -0.2666667
+Barton Gellman | -0.3111111
+Verizon Wireless | -0.3333333
+Angela Merkel | -0.3777778
+Anatoly Kucherena | -0.4
+Federal Migration Service | -0.4444444
+US State Department | -0.4444444
+Vladimir Putin | -0.4666667
+Sheremetyevo International Airport | -0.4666667
+Nicaragua | -0.4888889
+Evo Morales | -0.4888889
+Patrick Ventrell | -0.5111111
+Moscow | -0.5555556
+Bolivia | -0.5777778
+Kremlin | -0.6
+Russia | -0.6222222
+Venezuela | -0.6222222
+United States of America | -0.6666667
+Latin America | -0.7333333
+Barack Obama | -0.7555556
+Jay Carney | -0.7555556
+South America | -0.8
+
+
+## Video 2: Egypt’s Morsi Vows to Stay in Power.
+URL: http://www.bbc.com/news/world-middle-east-23156103
+
+Entity Label  | Score  
+------------- | ------------- 
+Muslim Brotherhood | 0.441176471
+Mohamed Morsi | 0.352941176
+Islamist Nour Party | 0.323529412
+Arab Spring | 0.264705882
+Egypt opposition alliance | 0.235294118
+Abdul Fattah Sisi | 0.088235294
+Hosni Mubarak | -0.029411765
+Adly Mansour | -0.176470588
+Tahrir Square | -0.235294118
+Mohamed ElBaradei | -0.235294118
+Supreme Constitutional Court | -0.294117647
+Egypt | -0.352941176
+Cairo | -0.470588235
+Cairo University | -0.470588235
+Nasr | -0.529411765
+Jeremy Bowen | -0.705882353
+Nisha Pilla | -0.882352941
+
+## Video 3: Fukushima leak causes Japan concern 
+URL: http://www.bbc.com/news/world-asia-pacific-23425570
+
+Entity Label  | Score  
+------------- | ------------- 
+Fukushima Daiichi | 0.5
+Tokyo Electric Power Company | 0.476190476
+Reactor building no 3 | 0.404761905
+Nuclear Regulation Authority | 0.142857143
+Pacific Ocean | -0.357142857
+Nuclear Regulatory Commission | -0.357142857
+Japan | -0.380952381
+Naomi Hirose | -0.476190476
+Tokyo | -0.5
+Shunichi Tanaka | -0.523809524
+Shinzo Abe | -0.547619048
+Rupert Wingfield Hayes | -0.785714286
+TV Tokyo | -0.880952381
+
+## Video 4: Rallies in US after Zimmerman Verdict
+URL: http://www.bbc.com/news/world-us-canada-23312559
+
+Entity Label  | Score  
+------------- | ------------- 
+George Zimmerman | 0.444444444
+Trayvon Martin | 0.407407407
+National Association for the Advancement of Colored People (NAACP) | -0.037037037
+Rachel Jeantel | -0.185185185
+General Eric Holder | -0.222222222
+Rev. Lowman Oliver | -0.259259259
+Mark OMara | -0.259259259
+Sanford | -0.333333333
+Angela Corey | -0.37037037
+United States Department of Justice | -0.407407407
+Matt Gutman | -0.555555556
+Barack Obama | -0.592592593
+New York | -0.666666667
+Florida | -0.666666667
+Los Angeles | -0.703703704
+San Francisco | -0.740740741
+Times Square | -0.740740741
+Washington DC. | -0.814814815
+United States of America | -0.851851852
+
+## Video 5: Royal Baby Prince Named George 
+URL: http://www.bbc.com/news/uk-23429644
+
+Entity Label  | Score  
+------------- | ------------- 
+Kate Middleton Duchess of Cambridge | 0.357142857
+King George the VI Bertie | 0.357142857
+Prince George of Cambridge George Alexander Louis | 0.285714286
+Prince William Duke of Cambridge | 0.285714286
+King George V | 0.142857143
+Queen Elizabeth | 0.071428571
+Earl Louis Mountbatten | -0.142857143
+Prince Harry of Wales | -0.214285714
+Charles Prince of Wales | -0.285714286
+Queen Victoria | -0.285714286
+Balmoral Castle | -0.285714286
+Princess Margaret | -0.357142857
+Cambridge | -0.357142857
+Queen Mary of Teck | -0.357142857
+Kensington Palace | -0.428571429
+The Queen Mother Elizabeth Angela Marguerite Bowes-Lyon | -0.428571429
+Irish Republican Army | -0.428571429
+St Mary's Hospital | -0.5
+England Country | -0.5
+Great Britain | -0.5
+Suzannah Lipscomb | -0.571428571
+
+# Methodology for GroundTruth Generation
 
 We selected 5 short videos from the [BBC One Minute World News Website ](http://www.bbc.com/news/video_and_audio/). Each video lasted from 1 to 3 minutes. The selection covered a wide range of subjects specifically: politics, armed conflicts, environmental events, legal disputes, and social news. The intention behind this topic choice was to fit international audiences, since we planned to perform a user study with international participants. 
 Subtitles of the videos were not available; therefore, a member of the team manually transcribed the speech in the videos.  After obtaining the transcriptions, the following steps were performed in order to obtain a set of unbiased candidate entities. We chose to focus only on entities of the types person, organisation and location because they can directly translate or answer three questions: Who is involved? What happened? Where did it take place? These questions are a subset taken from a well known concept in journalism known as the 5Ws (_who_, _what_, _when_, _where_ and _why_), which emphasizes the fundamental dimensions that an informative journalistic text should report on. Regarding the questions _when_ and _why_, there where discarded because in order to acquire meaningfulness they need to be modeled not only by single entities but also by more complex relations between them that are out of the scope of the current paper.
